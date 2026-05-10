@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 4.1)
+project(ulyanov_leetcode)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(ulyanov_leetcode main.cpp
+        trapping-rain-water/TrappingRainWater.cpp
+        trapping-rain-water/TrappingRainWater.h)
