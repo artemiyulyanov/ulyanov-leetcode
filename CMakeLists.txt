@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(ulyanov_leetcode main.cpp
         trapping-rain-water/TrappingRainWater.cpp
-        trapping-rain-water/TrappingRainWater.h)
+        trapping-rain-water/TrappingRainWater.h
+        pascals-triangle/PascalsTriangle.cpp
+        pascals-triangle/PascalsTriangle.h)
