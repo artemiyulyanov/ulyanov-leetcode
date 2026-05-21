@@ -7,4 +7,6 @@ add_executable(ulyanov_leetcode main.cpp
         trapping-rain-water/TrappingRainWater.cpp
         trapping-rain-water/TrappingRainWater.h
         pascals-triangle/PascalsTriangle.cpp
-        pascals-triangle/PascalsTriangle.h)
+        pascals-triangle/PascalsTriangle.h
+        unique-paths/UniquePaths.cpp
+        unique-paths/UniquePaths.h)
