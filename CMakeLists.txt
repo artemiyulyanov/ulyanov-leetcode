@@ -9,4 +9,10 @@ add_executable(ulyanov_leetcode main.cpp
         pascals-triangle/PascalsTriangle.cpp
         pascals-triangle/PascalsTriangle.h
         unique-paths/UniquePaths.cpp
-        unique-paths/UniquePaths.h)
+        unique-paths/UniquePaths.h
+        group-anagrams/GroupAnagrams.cpp
+        group-anagrams/GroupAnagrams.h
+        zizag-conversion/ZigzagConversion.cpp
+        zizag-conversion/ZigzagConversion.h
+        regex-matching/RegexExpression.cpp
+        regex-matching/RegexExpression.h)
