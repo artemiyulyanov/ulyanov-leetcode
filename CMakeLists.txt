@@ -15,4 +15,6 @@ add_executable(ulyanov_leetcode main.cpp
         zizag-conversion/ZigzagConversion.cpp
         zizag-conversion/ZigzagConversion.h
         regex-matching/RegexExpression.cpp
-        regex-matching/RegexExpression.h)
+        regex-matching/RegexExpression.h
+        sqrt/Sqrt.cpp
+        sqrt/Sqrt.h)
