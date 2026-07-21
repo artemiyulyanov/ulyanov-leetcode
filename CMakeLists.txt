@@ -17,4 +17,14 @@ add_executable(ulyanov_leetcode main.cpp
         regex-matching/RegexExpression.cpp
         regex-matching/RegexExpression.h
         sqrt/Sqrt.cpp
-        sqrt/Sqrt.h)
+        sqrt/Sqrt.h
+        gcd-of-odd-even-nums/GcdOfOddEvenNums.h
+        gcd-of-odd-even-nums/GcdOfOddEvenNums.cpp
+        longest-common-prefix/LongestCommonPrefix.cpp
+        longest-common-prefix/LongestCommonPrefix.h
+        three-sum/ThreeSum.cpp
+        three-sum/ThreeSum.h
+        container-with-most-water/ContainerWithMostWater.cpp
+        container-with-most-water/ContainerWithMostWater.h
+        three-sum-closest/ThreeSumClosest.cpp
+        three-sum-closest/ThreeSumClosest.h)
