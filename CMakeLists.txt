@@ -27,4 +27,13 @@ add_executable(ulyanov_leetcode main.cpp
         container-with-most-water/ContainerWithMostWater.cpp
         container-with-most-water/ContainerWithMostWater.h
         three-sum-closest/ThreeSumClosest.cpp
-        three-sum-closest/ThreeSumClosest.h)
+        three-sum-closest/ThreeSumClosest.h
+        remove-duplicates/RemoveDuplicates.cpp
+        remove-duplicates/RemoveDuplicates.h
+        remove-element/RemoveElement.cpp
+        remove-element/RemoveElement.h
+        first-occur-in-string/FirstOccurInString.cpp
+        first-occur-in-string/FirstOccurInString.h
+        next-permutation/NextPermutation.cpp
+        next-permutation/NextPermutation.h
+)
